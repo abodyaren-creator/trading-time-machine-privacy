@@ -3,252 +3,264 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - trading simulator 3R (T.T.M.3.R)</title>
+    <title>Privacy Policy - Trading Simulator 3R</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: #0A0E17;
-            color: #E0E0E0;
-            line-height: 1.7;
-            padding: 20px;
-            max-width: 800px;
-            margin: 0 auto;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Tahoma, sans-serif;
+            background: #0A0E17; color: #E0E0E0; line-height: 1.7;
+            padding: 20px; max-width: 800px; margin: 0 auto;
         }
         h1 { color: #FFD700; font-size: 28px; margin-bottom: 8px; }
         h2 { color: #4A9EFF; font-size: 20px; margin-top: 28px; margin-bottom: 12px; }
         p, li { font-size: 15px; margin-bottom: 8px; }
-        ul { padding-left: 24px; }
+        ul { padding-inline-start: 24px; }
         .date { color: #888; font-size: 13px; margin-bottom: 24px; }
-        .contact { color: #4A9EFF; }
         a { color: #4A9EFF; }
-        .lang-toggle { text-align: right; margin-bottom: 20px; }
-        .lang-toggle button {
+        .langs { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 20px; }
+        .langs button {
             background: #1A1F2E; color: #4A9EFF; border: 1px solid #4A9EFF;
-            padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 14px;
+            padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 14px;
         }
-        .section { display: block; }
         .hidden { display: none; }
     </style>
 </head>
 <body>
-    <div class="lang-toggle">
-        <button onclick="toggleLang()">&#x0639;&#x0631;&#x0628;&#x064A; / English</button>
+    <div class="langs">
+        <button onclick="show('en')">English</button>
+        <button onclick="show('ar')">العربية</button>
+        <button onclick="show('fr')">Français</button>
     </div>
 
-    <!-- English Version -->
-    <div id="en" class="section">
+    <!-- ===================== English ===================== -->
+    <div id="en" lang="en" dir="ltr">
         <h1>Privacy Policy</h1>
-        <p><strong>trading simulator 3R (T.T.M.3.R)</strong></p>
-        <p class="date">Effective Date: March 1, 2026 | Last Updated: May 4, 2026</p>
-        <p>Developer: al3reen<br>
-        Email: <a href="mailto:abdullahalorynan@gmail.com" class="contact">abdullahalorynan@gmail.com</a></p>
+        <p><strong>Trading Simulator 3R</strong></p>
+        <p class="date">Effective: March 1, 2026 · Last updated: December 10, 2026</p>
+        <p>Developer: al3reen · Email: <a href="mailto:abdullahalorynan@gmail.com">abdullahalorynan@gmail.com</a></p>
 
-        <h2>1. Information We Collect</h2>
+        <h2>1. What we collect</h2>
         <ul>
-            <li>We do not collect any personally identifiable information (PII)</li>
-            <li>We do not require login or account creation</li>
-            <li>All gameplay and progress data is stored locally on your device only</li>
-            <li>We do not access contacts, photos, location, or any sensitive data</li>
+            <li>No account, no login, and no name, email or phone number.</li>
+            <li>Your progress, balance and settings are stored only on your device.</li>
+            <li>We never access your contacts, photos, GPS location or other sensitive data.</li>
         </ul>
 
-        <h2>2. Analytics and Crash Reporting (With Your Consent)</h2>
+        <h2>2. Analytics and crash reports (only with your consent)</h2>
         <ul>
-            <li>We use <strong>Mixpanel</strong> to analyze app usage (gameplay statistics, completed stages, events)</li>
-            <li>We use <strong>Sentry</strong> to monitor crashes and improve stability</li>
-            <li>Sentry may collect: device type, OS version, crash details (no personal data is collected)</li>
-            <li>These services are only activated after your consent on first use</li>
-            <li>You can enable or disable analytics at any time from: Settings &gt; Analytics</li>
+            <li>We use Google Firebase Analytics to understand how the app is used (rounds played, stages completed, screens and similar events), and Firebase Crashlytics to fix crashes.</li>
+            <li>Both stay off until you agree on first launch. You can turn them off at any time in Settings &gt; Analytics.</li>
+            <li>When on, Firebase may collect: device model, OS version, device language and time zone, crash details, and a random ID for this install. Analytics may infer your approximate country or city from your IP address.</li>
+            <li>This data is not linked to your identity and is not used for advertising or tracking.</li>
         </ul>
 
-        <h2>3. Advertising</h2>
+        <h2>3. No ads, no tracking</h2>
         <ul>
-            <li>The app displays in-app ads (banners and interstitials) to support development</li>
-            <li>We use <strong>Appodeal</strong> as a mediation platform that partners with 70+ ad networks (including Unity Ads, AppLovin, Mintegral, Vungle, BigoAds, Chartboost, and others)</li>
-            <li>To deliver relevant ads, Appodeal and its ad-network partners may collect:
-                <ul>
-                    <li>Advertising ID (GAID on Android / IDFA on iOS)</li>
-                    <li>IP address</li>
-                    <li>Device type and operating system version</li>
-                    <li>Approximate location (country level only)</li>
-                    <li>Ad interaction data (impressions, clicks)</li>
-                </ul>
-            </li>
-            <li>We do <strong>not</strong> collect precise geographic location</li>
-            <li>You can opt out of personalized ads from: Device Settings &gt; Privacy &gt; Ads (or reset your advertising ID)</li>
-            <li>EU/UK users: a GDPR consent screen is shown before ads are loaded</li>
-            <li>California users: CCPA rights apply</li>
-            <li>For details, see the <a href="https://appodeal.com/privacy-policy" class="contact">Appodeal Privacy Policy</a> and <a href="https://policies.google.com/privacy" class="contact">Google Privacy Policy</a></li>
+            <li>The app shows no ads and contains no advertising SDK.</li>
+            <li>We do not use the advertising identifier (IDFA) and do not track you across other apps or websites.</li>
         </ul>
 
-        <h2>4. Subscriptions and Purchases</h2>
+        <h2>4. Notifications (only if you turn them on)</h2>
         <ul>
-            <li>This app does <strong>not</strong> currently offer any in-app purchases or subscriptions</li>
-            <li>We do not collect or store any payment information</li>
-            <li>If subscriptions are added in the future, this policy will be updated accordingly</li>
+            <li>Reminders are optional and silent. You are asked after your first finished round, and can turn them off in Settings.</li>
+            <li>Only when reminders are on does Firebase Cloud Messaging create a device token, used only to deliver notifications. Turning reminders off deletes it.</li>
         </ul>
 
-        <h2>5. Market Data</h2>
+        <h2>5. Remote settings</h2>
         <ul>
-            <li>The app uses publicly available historical market data bundled within the app for educational purposes only</li>
-            <li>No live market data is downloaded or transmitted</li>
-            <li>No personal data is collected when accessing market data</li>
+            <li>Firebase Remote Config is used only to check for required updates and maintenance mode. It receives basic technical data (app version, OS version, language, country code), never personal data.</li>
         </ul>
 
-        <h2>6. Remote Configuration</h2>
+        <h2>6. Market data</h2>
         <ul>
-            <li>We use <strong>Supabase</strong> to check for mandatory updates and maintenance mode only</li>
-            <li>No personal data is sent in these requests</li>
+            <li>Historical prices are bundled inside the app for educational use. No market data is downloaded after installation.</li>
         </ul>
 
-        <h2>7. Data Storage and Deletion</h2>
+        <h2>7. Purchases</h2>
         <ul>
-            <li>All progress and gameplay data is stored locally on your device only</li>
-            <li>Uninstalling the app permanently deletes all data</li>
-            <li>You can delete all your data from within the app via Settings &gt; Delete All Data</li>
+            <li>The app has no in-app purchases or subscriptions, and collects no payment information.</li>
         </ul>
 
-        <h2>8. Your Rights</h2>
+        <h2>8. Deleting your data</h2>
         <ul>
-            <li>You have the right to delete your data at any time (via app uninstall or Settings)</li>
-            <li>You have the right to disable analytics and crash reporting from Settings</li>
-            <li>You have the right to cancel your subscription at any time</li>
+            <li>In the app: Settings &gt; Delete All Data. This erases your data on the device, stops reminders, and deletes the notification token and analytics ID.</li>
+            <li>Uninstalling the app also erases all data stored on the device.</li>
+            <li>Data already sent to Firebase (with your consent) is kept by Google for the configured retention period, then deleted automatically. To request earlier deletion, see <a href="data-deletion.html">Data deletion</a>.</li>
         </ul>
 
         <h2>9. Children</h2>
         <ul>
-            <li>This app is not intended for children under 13</li>
-            <li>We do not knowingly collect data from children</li>
+            <li>The app needs no account and asks no one for personal data, including children. We do not knowingly collect personal data from children.</li>
         </ul>
 
-        <h2>10. Data Security</h2>
+        <h2>10. Security</h2>
         <ul>
-            <li>All internet communications use HTTPS with Certificate Pinning</li>
-            <li>We do not store any personal data on external servers</li>
-            <li>Subscription data is encrypted locally using FlutterSecureStorage</li>
+            <li>All network connections use HTTPS. Your progress is protected on the device with an integrity check.</li>
         </ul>
 
-        <h2>11. Changes</h2>
+        <h2>11. Changes and contact</h2>
         <ul>
-            <li>We may update this policy from time to time</li>
-            <li>We will notify you of material changes through the app</li>
+            <li>We may update this policy; important changes will be shown in the app.</li>
+            <li>Questions: <a href="mailto:abdullahalorynan@gmail.com">abdullahalorynan@gmail.com</a></li>
         </ul>
-
-        <h2>12. Contact</h2>
-        <p>For questions about this policy:<br>
-        Email: <a href="mailto:abdullahalorynan@gmail.com" class="contact">abdullahalorynan@gmail.com</a></p>
     </div>
 
-    <!-- Arabic Version -->
-    <div id="ar" class="section hidden" dir="rtl" lang="ar">
-        <h1>&#x0633;&#x064A;&#x0627;&#x0633;&#x0629; &#x0627;&#x0644;&#x062E;&#x0635;&#x0648;&#x0635;&#x064A;&#x0629;</h1>
-        <p><strong>trading simulator 3R (T.T.M.3.R) - &#x0622;&#x0644;&#x0629; &#x0632;&#x0645;&#x0646; &#x0627;&#x0644;&#x062A;&#x062F;&#x0627;&#x0648;&#x0644;</strong></p>
-        <p class="date">تاريخ السريان: 1 مارس 2026 | آخر تحديث: 4 مايو 2026</p>
-        <p>&#x0627;&#x0644;&#x0645;&#x0637;&#x0648;&#x0651;&#x0631;: al3reen<br>
-        &#x0627;&#x0644;&#x0628;&#x0631;&#x064A;&#x062F; &#x0627;&#x0644;&#x0625;&#x0644;&#x0643;&#x062A;&#x0631;&#x0648;&#x0646;&#x064A;: <a href="mailto:abdullahalorynan@gmail.com" class="contact">abdullahalorynan@gmail.com</a></p>
+    <!-- ===================== العربية ===================== -->
+    <div id="ar" lang="ar" dir="rtl" class="hidden">
+        <h1>سياسة الخصوصية</h1>
+        <p><strong>Trading Simulator 3R</strong></p>
+        <p class="date">تاريخ السريان: 1 مارس 2026 · آخر تحديث: 10 ديسمبر 2026</p>
+        <p>المطوّر: al3reen · البريد: <a href="mailto:abdullahalorynan@gmail.com">abdullahalorynan@gmail.com</a></p>
 
-        <h2>1. &#x0627;&#x0644;&#x0645;&#x0639;&#x0644;&#x0648;&#x0645;&#x0627;&#x062A; &#x0627;&#x0644;&#x062A;&#x064A; &#x0646;&#x062C;&#x0645;&#x0639;&#x0647;&#x0627;</h2>
+        <h2>1. ماذا نجمع</h2>
         <ul>
-            <li>&#x0644;&#x0627; &#x0646;&#x062C;&#x0645;&#x0639; &#x0623;&#x064A; &#x0645;&#x0639;&#x0644;&#x0648;&#x0645;&#x0627;&#x062A; &#x0634;&#x062E;&#x0635;&#x064A;&#x0629; &#x062A;&#x0639;&#x0631;&#x064A;&#x0641;&#x064A;&#x0629; (PII)</li>
-            <li>&#x0644;&#x0627; &#x0646;&#x0637;&#x0644;&#x0628; &#x062A;&#x0633;&#x062C;&#x064A;&#x0644; &#x062F;&#x062E;&#x0648;&#x0644; &#x0623;&#x0648; &#x0625;&#x0646;&#x0634;&#x0627;&#x0621; &#x062D;&#x0633;&#x0627;&#x0628;</li>
-            <li>&#x062C;&#x0645;&#x064A;&#x0639; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0627;&#x0644;&#x0644;&#x0639;&#x0628; &#x0648;&#x0627;&#x0644;&#x062A;&#x0642;&#x062F;&#x0645; &#x062A;&#x064F;&#x062E;&#x0632;&#x0646; &#x0645;&#x062D;&#x0644;&#x064A;&#x0627;&#x064B; &#x0639;&#x0644;&#x0649; &#x062C;&#x0647;&#x0627;&#x0632;&#x0643; &#x0641;&#x0642;&#x0637;</li>
-            <li>&#x0644;&#x0627; &#x0646;&#x0635;&#x0644; &#x0625;&#x0644;&#x0649; &#x062C;&#x0647;&#x0627;&#x062A; &#x0627;&#x0644;&#x0627;&#x062A;&#x0635;&#x0627;&#x0644; &#x0623;&#x0648; &#x0627;&#x0644;&#x0635;&#x0648;&#x0631; &#x0623;&#x0648; &#x0627;&#x0644;&#x0645;&#x0648;&#x0642;&#x0639; &#x0623;&#x0648; &#x0623;&#x064A; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x062D;&#x0633;&#x0627;&#x0633;&#x0629;</li>
+            <li>لا يوجد حساب ولا تسجيل دخول، ولا نطلب اسماً أو بريداً أو رقم جوال.</li>
+            <li>تقدّمك ورصيدك وإعداداتك محفوظة على جهازك فقط.</li>
+            <li>لا نصل أبداً إلى جهات الاتصال أو الصور أو موقع GPS أو أي بيانات حساسة.</li>
         </ul>
 
-        <h2>2. &#x0627;&#x0644;&#x062A;&#x062D;&#x0644;&#x064A;&#x0644;&#x0627;&#x062A; &#x0648;&#x062A;&#x0642;&#x0627;&#x0631;&#x064A;&#x0631; &#x0627;&#x0644;&#x0623;&#x0639;&#x0637;&#x0627;&#x0644; (&#x0628;&#x0645;&#x0648;&#x0627;&#x0641;&#x0642;&#x062A;&#x0643;)</h2>
+        <h2>2. التحليلات وتقارير الأعطال (بموافقتك فقط)</h2>
         <ul>
-            <li>&#x0646;&#x0633;&#x062A;&#x062E;&#x062F;&#x0645; <strong>Mixpanel</strong> &#x0644;&#x062A;&#x062D;&#x0644;&#x064A;&#x0644; &#x0627;&#x0633;&#x062A;&#x062E;&#x062F;&#x0627;&#x0645; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642; (&#x0625;&#x062D;&#x0635;&#x0627;&#x0626;&#x064A;&#x0627;&#x062A; &#x0627;&#x0644;&#x0644;&#x0639;&#x0628;&#x060C; &#x0627;&#x0644;&#x0645;&#x0631;&#x0627;&#x062D;&#x0644; &#x0627;&#x0644;&#x0645;&#x0643;&#x062A;&#x0645;&#x0644;&#x0629;&#x060C; &#x0627;&#x0644;&#x0623;&#x062D;&#x062F;&#x0627;&#x062B;)</li>
-            <li>&#x0646;&#x0633;&#x062A;&#x062E;&#x062F;&#x0645; <strong>Sentry</strong> &#x0644;&#x0631;&#x0635;&#x062F; &#x0627;&#x0644;&#x0623;&#x0639;&#x0637;&#x0627;&#x0644; &#x0648;&#x062A;&#x062D;&#x0633;&#x064A;&#x0646; &#x0627;&#x0644;&#x0627;&#x0633;&#x062A;&#x0642;&#x0631;&#x0627;&#x0631;</li>
-            <li>Sentry &#x0642;&#x062F; &#x064A;&#x062C;&#x0645;&#x0639;: &#x0646;&#x0648;&#x0639; &#x0627;&#x0644;&#x062C;&#x0647;&#x0627;&#x0632;&#x060C; &#x0646;&#x0638;&#x0627;&#x0645; &#x0627;&#x0644;&#x062A;&#x0634;&#x063A;&#x064A;&#x0644;&#x060C; &#x062A;&#x0641;&#x0627;&#x0635;&#x064A;&#x0644; &#x0627;&#x0644;&#x0639;&#x0637;&#x0644; (&#x0644;&#x0627; &#x064A;&#x062C;&#x0645;&#x0639; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0634;&#x062E;&#x0635;&#x064A;&#x0629;)</li>
-            <li>&#x0647;&#x0630;&#x0647; &#x0627;&#x0644;&#x062E;&#x062F;&#x0645;&#x0627;&#x062A; &#x0644;&#x0627; &#x062A;&#x0639;&#x0645;&#x0644; &#x0625;&#x0644;&#x0627; &#x0628;&#x0639;&#x062F; &#x0645;&#x0648;&#x0627;&#x0641;&#x0642;&#x062A;&#x0643; &#x0639;&#x0646;&#x062F; &#x0623;&#x0648;&#x0644; &#x0627;&#x0633;&#x062A;&#x062E;&#x062F;&#x0627;&#x0645;</li>
-            <li>&#x064A;&#x0645;&#x0643;&#x0646;&#x0643; &#x062A;&#x0641;&#x0639;&#x064A;&#x0644; &#x0623;&#x0648; &#x0625;&#x064A;&#x0642;&#x0627;&#x0641; &#x0627;&#x0644;&#x062A;&#x062D;&#x0644;&#x064A;&#x0644;&#x0627;&#x062A; &#x0641;&#x064A; &#x0623;&#x064A; &#x0648;&#x0642;&#x062A; &#x0645;&#x0646;: &#x0627;&#x0644;&#x0625;&#x0639;&#x062F;&#x0627;&#x062F;&#x0627;&#x062A; &gt; &#x0627;&#x0644;&#x062A;&#x062D;&#x0644;&#x064A;&#x0644;&#x0627;&#x062A;</li>
+            <li>نستخدم Google Firebase Analytics لفهم استخدام التطبيق (الجولات، والمراحل المكتملة، والشاشات وما يشبهها)، وFirebase Crashlytics لإصلاح الأعطال.</li>
+            <li>الاثنان متوقفان حتى توافق عند أول تشغيل، وتقدر توقفهما في أي وقت من الإعدادات &gt; التحليلات.</li>
+            <li>عند تفعيلهما قد يجمع Firebase: نوع الجهاز، ونظام التشغيل، ولغة الجهاز ومنطقته الزمنية، وتفاصيل الأعطال، ورقماً عشوائياً خاصاً بهذا التثبيت. وقد تستنتج التحليلات دولتك أو مدينتك التقريبية من عنوان الإنترنت (IP).</li>
+            <li>هذه البيانات غير مربوطة بهويتك، ولا تُستخدم للإعلانات أو التتبع.</li>
         </ul>
 
-        <h2>3. الإعلانات</h2>
+        <h2>3. بدون إعلانات وبدون تتبع</h2>
         <ul>
-            <li>يعرض التطبيق إعلانات داخل التطبيق (بانر وإعلانات بينية) لدعم التطوير</li>
-            <li>نستخدم <strong>Appodeal</strong> كمنصة وساطة إعلانية تتعاون مع 70+ شبكة إعلانية (Unity Ads, AppLovin, Mintegral, Vungle, BigoAds, Chartboost وغيرها)</li>
-            <li>لعرض إعلانات ذات صلة، قد تجمع Appodeal وشركاؤها:
-                <ul>
-                    <li>معرّف الإعلان (Advertising ID / GAID / IDFA)</li>
-                    <li>عنوان IP</li>
-                    <li>نوع الجهاز ونظام التشغيل</li>
-                    <li>الموقع التقريبي (مستوى الدولة فقط)</li>
-                    <li>بيانات تفاعلك مع الإعلان (عرض، ضغط)</li>
-                </ul>
-            </li>
-            <li><strong>لا</strong> نجمع الموقع الجغرافي الدقيق</li>
-            <li>يمكنك إيقاف الإعلانات الشخصية من إعدادات جهازك &gt; الخصوصية &gt; الإعلانات</li>
-            <li>للمستخدمين في الاتحاد الأوروبي/المملكة المتحدة: تظهر شاشة موافقة GDPR قبل عرض الإعلانات</li>
-            <li>للمستخدمين في كاليفورنيا: تطبق حقوق CCPA</li>
-            <li>للتفاصيل، راجع <a href="https://appodeal.com/privacy-policy" class="contact">سياسة خصوصية Appodeal</a> و<a href="https://policies.google.com/privacy" class="contact">سياسة خصوصية Google</a></li>
+            <li>التطبيق لا يعرض إعلانات، ولا يحتوي على أي مكتبة إعلانية.</li>
+            <li>لا نستخدم معرّف الإعلان (IDFA)، ولا نتتبعك عبر التطبيقات والمواقع الأخرى.</li>
         </ul>
 
-        <h2>4. &#x0627;&#x0644;&#x0627;&#x0634;&#x062A;&#x0631;&#x0627;&#x0643;&#x0627;&#x062A; &#x0648;&#x0627;&#x0644;&#x0645;&#x0634;&#x062A;&#x0631;&#x064A;&#x0627;&#x062A;</h2>
+        <h2>4. الإشعارات (فقط إذا فعّلتها)</h2>
         <ul>
-            <li>&#x0647;&#x0630;&#x0627; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642; <strong>&#x0644;&#x0627;</strong> &#x064A;&#x0642;&#x062F;&#x0645; &#x062D;&#x0627;&#x0644;&#x064A;&#x0627;&#x064B; &#x0623;&#x064A; &#x0639;&#x0645;&#x0644;&#x064A;&#x0627;&#x062A; &#x0634;&#x0631;&#x0627;&#x0621; &#x0623;&#x0648; &#x0627;&#x0634;&#x062A;&#x0631;&#x0627;&#x0643;&#x0627;&#x062A; &#x062F;&#x0627;&#x062E;&#x0644; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642;</li>
-            <li>&#x0644;&#x0627; &#x0646;&#x062C;&#x0645;&#x0639; &#x0623;&#x0648; &#x0646;&#x062E;&#x0632;&#x0646; &#x0623;&#x064A; &#x0645;&#x0639;&#x0644;&#x0648;&#x0645;&#x0627;&#x062A; &#x062F;&#x0641;&#x0639;</li>
-            <li>&#x0641;&#x064A; &#x062D;&#x0627;&#x0644; &#x0625;&#x0636;&#x0627;&#x0641;&#x0629; &#x0627;&#x0634;&#x062A;&#x0631;&#x0627;&#x0643;&#x0627;&#x062A; &#x0645;&#x0633;&#x062A;&#x0642;&#x0628;&#x0644;&#x0627;&#x064B;&#x060C; &#x0633;&#x064A;&#x062A;&#x0645; &#x062A;&#x062D;&#x062F;&#x064A;&#x062B; &#x0647;&#x0630;&#x0647; &#x0627;&#x0644;&#x0633;&#x064A;&#x0627;&#x0633;&#x0629; &#x0648;&#x0641;&#x0642;&#x0627;&#x064B; &#x0644;&#x0630;&#x0644;&#x0643;</li>
+            <li>التذكيرات اختيارية وبدون صوت. نسألك عنها بعد أول جولة تكملها، وتقدر توقفها من الإعدادات.</li>
+            <li>فقط عند تفعيل التذكيرات ينشئ Firebase Cloud Messaging رمزاً للجهاز لإيصال الإشعارات، وإيقافها يحذف هذا الرمز.</li>
         </ul>
 
-        <h2>5. بيانات السوق</h2>
+        <h2>5. الإعدادات عن بُعد</h2>
         <ul>
-            <li>يستخدم التطبيق بيانات تاريخية عامة محزومة داخل التطبيق للأغراض التعليمية فقط</li>
-            <li>لا يتم تحميل أو إرسال أي بيانات سوق حية</li>
-            <li>لا يتم جمع أي بيانات شخصية عند الوصول إلى بيانات السوق</li>
+            <li>نستخدم Firebase Remote Config فقط للتحقق من التحديثات الإجبارية ووضع الصيانة. يستقبل بيانات تقنية بسيطة (إصدار التطبيق والنظام، واللغة، ورمز الدولة)، ولا يستقبل أي بيانات شخصية.</li>
         </ul>
 
-        <h2>6. &#x0627;&#x0644;&#x0625;&#x0639;&#x062F;&#x0627;&#x062F;&#x0627;&#x062A; &#x0639;&#x0646; &#x0628;&#x064F;&#x0639;&#x062F;</h2>
+        <h2>6. بيانات السوق</h2>
         <ul>
-            <li>&#x0646;&#x0633;&#x062A;&#x062E;&#x062F;&#x0645; <strong>Supabase</strong> &#x0644;&#x0644;&#x062A;&#x062D;&#x0642;&#x0642; &#x0645;&#x0646; &#x0627;&#x0644;&#x062A;&#x062D;&#x062F;&#x064A;&#x062B;&#x0627;&#x062A; &#x0627;&#x0644;&#x0625;&#x062C;&#x0628;&#x0627;&#x0631;&#x064A;&#x0629; &#x0648;&#x0648;&#x0636;&#x0639; &#x0627;&#x0644;&#x0635;&#x064A;&#x0627;&#x0646;&#x0629; &#x0641;&#x0642;&#x0637;</li>
-            <li>&#x0644;&#x0627; &#x064A;&#x062A;&#x0645; &#x0625;&#x0631;&#x0633;&#x0627;&#x0644; &#x0623;&#x064A; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0634;&#x062E;&#x0635;&#x064A;&#x0629; &#x0641;&#x064A; &#x0647;&#x0630;&#x0647; &#x0627;&#x0644;&#x0637;&#x0644;&#x0628;&#x0627;&#x062A;</li>
+            <li>الأسعار التاريخية مضمّنة داخل التطبيق للأغراض التعليمية، ولا يُحمَّل أي شيء من الإنترنت بعد التثبيت.</li>
         </ul>
 
-        <h2>7. &#x062A;&#x062E;&#x0632;&#x064A;&#x0646; &#x0627;&#x0644;&#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0648;&#x062D;&#x0630;&#x0641;&#x0647;&#x0627;</h2>
+        <h2>7. المشتريات</h2>
         <ul>
-            <li>&#x062C;&#x0645;&#x064A;&#x0639; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0627;&#x0644;&#x062A;&#x0642;&#x062F;&#x0645; &#x0648;&#x0627;&#x0644;&#x0644;&#x0639;&#x0628; &#x062A;&#x064F;&#x062E;&#x0632;&#x0646; &#x0645;&#x062D;&#x0644;&#x064A;&#x0627;&#x064B; &#x0639;&#x0644;&#x0649; &#x062C;&#x0647;&#x0627;&#x0632;&#x0643; &#x0641;&#x0642;&#x0637;</li>
-            <li>&#x062D;&#x0630;&#x0641; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642; &#x064A;&#x062D;&#x0630;&#x0641; &#x062C;&#x0645;&#x064A;&#x0639; &#x0627;&#x0644;&#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0646;&#x0647;&#x0627;&#x0626;&#x064A;&#x0627;&#x064B;</li>
-            <li>&#x064A;&#x0645;&#x0643;&#x0646;&#x0643; &#x062D;&#x0630;&#x0641; &#x062C;&#x0645;&#x064A;&#x0639; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A;&#x0643; &#x0645;&#x0646; &#x062F;&#x0627;&#x062E;&#x0644; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642; &#x0639;&#x0628;&#x0631; &#x0627;&#x0644;&#x0625;&#x0639;&#x062F;&#x0627;&#x062F;&#x0627;&#x062A; &gt; &#x062D;&#x0630;&#x0641; &#x062C;&#x0645;&#x064A;&#x0639; &#x0627;&#x0644;&#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A;</li>
+            <li>لا توجد مشتريات أو اشتراكات داخل التطبيق، ولا نجمع أي بيانات دفع.</li>
         </ul>
 
-        <h2>8. &#x062D;&#x0642;&#x0648;&#x0642;&#x0643;</h2>
+        <h2>8. حذف بياناتك</h2>
         <ul>
-            <li>&#x0644;&#x0643; &#x0627;&#x0644;&#x062D;&#x0642; &#x0641;&#x064A; &#x062D;&#x0630;&#x0641; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A;&#x0643; &#x0641;&#x064A; &#x0623;&#x064A; &#x0648;&#x0642;&#x062A; (&#x0639;&#x0628;&#x0631; &#x062D;&#x0630;&#x0641; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642; &#x0623;&#x0648; &#x0645;&#x0646; &#x0627;&#x0644;&#x0625;&#x0639;&#x062F;&#x0627;&#x062F;&#x0627;&#x062A;)</li>
-            <li>&#x0644;&#x0643; &#x0627;&#x0644;&#x062D;&#x0642; &#x0641;&#x064A; &#x0625;&#x064A;&#x0642;&#x0627;&#x0641; &#x0627;&#x0644;&#x062A;&#x062D;&#x0644;&#x064A;&#x0644;&#x0627;&#x062A; &#x0648;&#x062A;&#x0642;&#x0627;&#x0631;&#x064A;&#x0631; &#x0627;&#x0644;&#x0623;&#x0639;&#x0637;&#x0627;&#x0644; &#x0645;&#x0646; &#x0627;&#x0644;&#x0625;&#x0639;&#x062F;&#x0627;&#x062F;&#x0627;&#x062A;</li>
-            <li>&#x0644;&#x0643; &#x0627;&#x0644;&#x062D;&#x0642; &#x0641;&#x064A; &#x0625;&#x0644;&#x063A;&#x0627;&#x0621; &#x0627;&#x0634;&#x062A;&#x0631;&#x0627;&#x0643;&#x0643; &#x0641;&#x064A; &#x0623;&#x064A; &#x0648;&#x0642;&#x062A;</li>
+            <li>من داخل التطبيق: الإعدادات &gt; حذف جميع البيانات. هذا يمسح بياناتك على الجهاز، ويوقف التذكيرات، ويحذف رمز الإشعارات ومعرّف التحليلات.</li>
+            <li>حذف التطبيق يمسح أيضاً كل البيانات المحفوظة على الجهاز.</li>
+            <li>البيانات التي أُرسلت سابقاً إلى Firebase (بموافقتك) تحتفظ بها Google حسب مدة الحفظ المحددة ثم تُحذف تلقائياً. لطلب الحذف قبلها: <a href="data-deletion.html">حذف البيانات</a>.</li>
         </ul>
 
-        <h2>9. &#x0627;&#x0644;&#x0623;&#x0637;&#x0641;&#x0627;&#x0644;</h2>
+        <h2>9. الأطفال</h2>
         <ul>
-            <li>&#x0647;&#x0630;&#x0627; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642; &#x063A;&#x064A;&#x0631; &#x0645;&#x0648;&#x062C;&#x0651;&#x0647; &#x0644;&#x0644;&#x0623;&#x0637;&#x0641;&#x0627;&#x0644; &#x062A;&#x062D;&#x062A; 13 &#x0633;&#x0646;&#x0629;</li>
-            <li>&#x0644;&#x0627; &#x0646;&#x062C;&#x0645;&#x0639; &#x0639;&#x0646; &#x0639;&#x0644;&#x0645; &#x0623;&#x064A; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0645;&#x0646; &#x0627;&#x0644;&#x0623;&#x0637;&#x0641;&#x0627;&#x0644;</li>
+            <li>التطبيق لا يحتاج حساباً ولا يطلب بيانات شخصية من أحد، بما في ذلك الأطفال. ولا نجمع عن علم أي بيانات شخصية من الأطفال.</li>
         </ul>
 
-        <h2>10. &#x0623;&#x0645;&#x0627;&#x0646; &#x0627;&#x0644;&#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A;</h2>
+        <h2>10. الأمان</h2>
         <ul>
-            <li>&#x062C;&#x0645;&#x064A;&#x0639; &#x0627;&#x0644;&#x0627;&#x062A;&#x0635;&#x0627;&#x0644;&#x0627;&#x062A; &#x0628;&#x0627;&#x0644;&#x0625;&#x0646;&#x062A;&#x0631;&#x0646;&#x062A; &#x062A;&#x062A;&#x0645; &#x0639;&#x0628;&#x0631; HTTPS &#x0645;&#x0639; &#x062A;&#x062B;&#x0628;&#x064A;&#x062A; &#x0627;&#x0644;&#x0634;&#x0647;&#x0627;&#x062F;&#x0627;&#x062A; (Certificate Pinning)</li>
-            <li>&#x0644;&#x0627; &#x0646;&#x062E;&#x0632;&#x0646; &#x0623;&#x064A; &#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0634;&#x062E;&#x0635;&#x064A;&#x0629; &#x0639;&#x0644;&#x0649; &#x062E;&#x0648;&#x0627;&#x062F;&#x0645; &#x062E;&#x0627;&#x0631;&#x062C;&#x064A;&#x0629;</li>
-            <li>&#x0628;&#x064A;&#x0627;&#x0646;&#x0627;&#x062A; &#x0627;&#x0644;&#x0627;&#x0634;&#x062A;&#x0631;&#x0627;&#x0643; &#x0645;&#x0634;&#x0641;&#x0651;&#x0631;&#x0629; &#x0645;&#x062D;&#x0644;&#x064A;&#x0627;&#x064B; &#x0628;&#x0627;&#x0633;&#x062A;&#x062E;&#x062F;&#x0627;&#x0645; FlutterSecureStorage</li>
+            <li>كل الاتصالات تتم عبر HTTPS، وتقدّمك محمي على الجهاز بنظام تحقق من السلامة.</li>
         </ul>
 
-        <h2>11. &#x0627;&#x0644;&#x062A;&#x0639;&#x062F;&#x064A;&#x0644;&#x0627;&#x062A;</h2>
+        <h2>11. التعديلات والتواصل</h2>
         <ul>
-            <li>&#x0642;&#x062F; &#x0646;&#x062D;&#x062F;&#x0651;&#x062B; &#x0647;&#x0630;&#x0647; &#x0627;&#x0644;&#x0633;&#x064A;&#x0627;&#x0633;&#x0629; &#x0645;&#x0646; &#x0648;&#x0642;&#x062A; &#x0644;&#x0622;&#x062E;&#x0631;</li>
-            <li>&#x0633;&#x0646;&#x064F;&#x0639;&#x0644;&#x0645;&#x0643; &#x0628;&#x0623;&#x064A; &#x062A;&#x063A;&#x064A;&#x064A;&#x0631;&#x0627;&#x062A; &#x062C;&#x0648;&#x0647;&#x0631;&#x064A;&#x0629; &#x0639;&#x0628;&#x0631; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642;</li>
+            <li>قد نحدّث هذه السياسة، وسنعرض التغييرات المهمة داخل التطبيق.</li>
+            <li>للأسئلة: <a href="mailto:abdullahalorynan@gmail.com">abdullahalorynan@gmail.com</a></li>
+        </ul>
+    </div>
+
+    <!-- ===================== Français ===================== -->
+    <div id="fr" lang="fr" dir="ltr" class="hidden">
+        <h1>Politique de confidentialité</h1>
+        <p><strong>Trading Simulator 3R</strong></p>
+        <p class="date">En vigueur : 1er mars 2026 · Dernière mise à jour : 10 décembre 2026</p>
+        <p>Développeur : al3reen · E-mail : <a href="mailto:abdullahalorynan@gmail.com">abdullahalorynan@gmail.com</a></p>
+
+        <h2>1. Ce que nous collectons</h2>
+        <ul>
+            <li>Aucun compte, aucune connexion, ni nom, ni e-mail, ni numéro de téléphone.</li>
+            <li>Votre progression, votre solde et vos réglages restent uniquement sur votre appareil.</li>
+            <li>Nous n’accédons jamais à vos contacts, photos, position GPS ou autres données sensibles.</li>
         </ul>
 
-        <h2>12. &#x0627;&#x0644;&#x062A;&#x0648;&#x0627;&#x0635;&#x0644;</h2>
-        <p>&#x0644;&#x0644;&#x0623;&#x0633;&#x0626;&#x0644;&#x0629; &#x0623;&#x0648; &#x0627;&#x0644;&#x0627;&#x0633;&#x062A;&#x0641;&#x0633;&#x0627;&#x0631;&#x0627;&#x062A; &#x062D;&#x0648;&#x0644; &#x0647;&#x0630;&#x0647; &#x0627;&#x0644;&#x0633;&#x064A;&#x0627;&#x0633;&#x0629;:<br>
-        &#x0627;&#x0644;&#x0628;&#x0631;&#x064A;&#x062F; &#x0627;&#x0644;&#x0625;&#x0644;&#x0643;&#x062A;&#x0631;&#x0648;&#x0646;&#x064A;: <a href="mailto:abdullahalorynan@gmail.com" class="contact">abdullahalorynan@gmail.com</a></p>
+        <h2>2. Statistiques et rapports de plantage (avec votre accord uniquement)</h2>
+        <ul>
+            <li>Nous utilisons Google Firebase Analytics pour comprendre l’utilisation de l’application (parties, étapes terminées, écrans et événements similaires) et Firebase Crashlytics pour corriger les plantages.</li>
+            <li>Les deux restent désactivés jusqu’à votre accord au premier lancement. Vous pouvez les désactiver à tout moment dans Paramètres &gt; Statistiques d’usage.</li>
+            <li>Une fois activé, Firebase peut collecter : modèle d’appareil, version du système, langue et fuseau horaire, détails des plantages et un identifiant aléatoire propre à cette installation. Les statistiques peuvent déduire votre pays ou ville approximatifs à partir de l’adresse IP.</li>
+            <li>Ces données ne sont pas liées à votre identité et ne servent ni à la publicité ni au suivi.</li>
+        </ul>
+
+        <h2>3. Ni publicité, ni suivi</h2>
+        <ul>
+            <li>L’application n’affiche aucune publicité et ne contient aucun SDK publicitaire.</li>
+            <li>Nous n’utilisons pas l’identifiant publicitaire (IDFA) et ne vous suivons pas sur d’autres applications ou sites.</li>
+        </ul>
+
+        <h2>4. Notifications (uniquement si vous les activez)</h2>
+        <ul>
+            <li>Les rappels sont facultatifs et silencieux. Ils vous sont proposés après votre première partie terminée et se désactivent dans les Paramètres.</li>
+            <li>Ce n’est que lorsque les rappels sont activés que Firebase Cloud Messaging crée un jeton d’appareil, utilisé uniquement pour les notifications. Les désactiver supprime ce jeton.</li>
+        </ul>
+
+        <h2>5. Réglages à distance</h2>
+        <ul>
+            <li>Firebase Remote Config sert uniquement à vérifier les mises à jour obligatoires et le mode maintenance. Il reçoit des données techniques de base (versions de l’application et du système, langue, code pays), jamais de données personnelles.</li>
+        </ul>
+
+        <h2>6. Données de marché</h2>
+        <ul>
+            <li>Les cours historiques sont intégrés à l’application à des fins éducatives. Aucune donnée de marché n’est téléchargée après l’installation.</li>
+        </ul>
+
+        <h2>7. Achats</h2>
+        <ul>
+            <li>L’application ne propose ni achats intégrés ni abonnements, et ne collecte aucune donnée de paiement.</li>
+        </ul>
+
+        <h2>8. Supprimer vos données</h2>
+        <ul>
+            <li>Dans l’application : Paramètres &gt; Supprimer toutes les données. Cela efface vos données sur l’appareil, arrête les rappels et supprime le jeton de notification et l’identifiant de statistiques.</li>
+            <li>Désinstaller l’application efface aussi toutes les données stockées sur l’appareil.</li>
+            <li>Les données déjà envoyées à Firebase (avec votre accord) sont conservées par Google selon la durée configurée, puis supprimées automatiquement. Pour une suppression plus rapide : <a href="data-deletion.html">Suppression des données</a>.</li>
+        </ul>
+
+        <h2>9. Enfants</h2>
+        <ul>
+            <li>L’application ne nécessite aucun compte et ne demande aucune donnée personnelle, y compris aux enfants. Nous ne collectons pas sciemment de données personnelles concernant des enfants.</li>
+        </ul>
+
+        <h2>10. Sécurité</h2>
+        <ul>
+            <li>Toutes les connexions utilisent HTTPS. Votre progression est protégée sur l’appareil par un contrôle d’intégrité.</li>
+        </ul>
+
+        <h2>11. Modifications et contact</h2>
+        <ul>
+            <li>Nous pouvons mettre à jour cette politique ; les changements importants seront signalés dans l’application.</li>
+            <li>Questions : <a href="mailto:abdullahalorynan@gmail.com">abdullahalorynan@gmail.com</a></li>
+        </ul>
     </div>
 
     <script>
-        function toggleLang() {
-            const en = document.getElementById('en');
-            const ar = document.getElementById('ar');
-            en.classList.toggle('hidden');
-            ar.classList.toggle('hidden');
+        function show(lang) {
+            ['en', 'ar', 'fr'].forEach(function (l) {
+                document.getElementById(l).classList.toggle('hidden', l !== lang);
+            });
+            document.documentElement.lang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
         }
+        var nav = (navigator.language || 'en').slice(0, 2);
+        show(nav === 'ar' || nav === 'fr' ? nav : 'en');
     </script>
 </body>
 </html>
